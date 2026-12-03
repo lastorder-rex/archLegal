@@ -5,6 +5,7 @@ import { createServerComponentClient } from '@supabase/auth-helpers-nextjs';
 import SupabaseProvider from '../components/providers/SupabaseProvider';
 import QueryProvider from '../components/providers/QueryProvider';
 import { CopyProtection } from '../components/CopyProtection';
+import { MigAnalytics } from '../components/MigAnalytics';
 import { cn } from '../lib/utils';
 import { isUserSessionExpired } from '@/lib/auth/user-session';
 import { CONTACTS } from '@/lib/constants/contacts';
@@ -114,6 +115,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           dangerouslySetInnerHTML={{ __html: JSON.stringify(siteStructuredData) }}
         />
         <CopyProtection />
+        <MigAnalytics />
         <SupabaseProvider initialSession={initialSession}>
           <QueryProvider>{children}</QueryProvider>
         </SupabaseProvider>
