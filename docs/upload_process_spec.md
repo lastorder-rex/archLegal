@@ -34,7 +34,7 @@
    - 중복 폴더명이 감지되면 전화번호 숫자 또는 타임스탬프를 접미사로 붙여 충돌 제거. Dry run 모드에서는 실제 드라이브 작업 없이 메타데이터만 기록.
 
 2. **결제 완료 처리**
-   - `PATCH /api/admin/payments/[id]`에서 `action=markPaid`가 호출되면 `user_payment_stages` 상태가 `paid`로 갱신되고, 완료 알림이 `payment_notifications`에 기록.
+   - 토스 결제 승인(`POST /api/payments/confirm`) 시 `user_payment_stages` 상태가 `paid`로 갱신되고, 완료 알림이 `payment_notifications`에 기록. (관리자 수기 완료 처리 API는 2026-12-03 제거)
    - 폴더 생성은 이전 단계에서 이미 완료되었으므로, 상신된 결제 단계는 이후 업로드 토큰 발급의 기준이 됨.
 
 3. **업로드 토큰 발급**

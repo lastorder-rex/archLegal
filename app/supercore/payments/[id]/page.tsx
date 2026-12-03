@@ -5,8 +5,6 @@ import { useRouter, useParams } from 'next/navigation';
 import SupercoreLayout from '@/components/supercore/SupercoreLayout';
 import AdminLoadingScreen from '@/components/supercore/AdminLoadingScreen';
 import { Button } from '@/components/ui/button';
-import { Input } from '@/components/ui/input';
-import { Label } from '@/components/ui/label';
 import { Check, X, Link as LinkIcon, Unplug } from 'lucide-react';
 import { CreditCardMultiple, Comment1, GoogleDrive, Link2AngularRight } from 'lineicons-react';
 import { useAdminAuth } from '@/hooks/useAdminAuth';
@@ -101,9 +99,6 @@ export default function AdminPaymentDetailPage() {
   const [revokingTokenId, setRevokingTokenId] = useState<string | null>(null);
   const [hoveredTokenId, setHoveredTokenId] = useState<string | null>(null);
 
-  const [paidAmountInput, setPaidAmountInput] = useState('');
-  const [paymentKeyInput, setPaymentKeyInput] = useState('');
-  const [reopenReason, setReopenReason] = useState('');
 
   const loadPaymentDetail = useCallback(async () => {
     if (!paymentId) {
@@ -124,14 +119,6 @@ export default function AdminPaymentDetailPage() {
       const data = await response.json();
       const detail: PaymentDetail = data.payment;
       setPayment(detail);
-      if (detail.paidAmount !== null) {
-        setPaidAmountInput(String(detail.paidAmount));
-      } else if (detail.requestAmount !== null) {
-        setPaidAmountInput(String(detail.requestAmount));
-      } else {
-        setPaidAmountInput('');
-      }
-      setPaymentKeyInput(detail.paymentKey ?? '');
     } catch (error) {
       console.error('결제 상세 조회 오류', error);
       alert('결제 정보를 불러오는 중 오류가 발생했습니다.');
@@ -371,39 +358,6 @@ export default function AdminPaymentDetailPage() {
                 </div>
               </div>
 
-              <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div className="space-y-2">
-                  <Label htmlFor="paidAmount">결제 금액(수기 입력)</Label>
-                  <Input
-                    id="paidAmount"
-                    type="number"
-                    value={paidAmountInput}
-                    onChange={(e) => setPaidAmountInput(e.target.value)}
-                    placeholder="예: 5000000"
-                  />
-                </div>
-                <div className="space-y-2">
-                  <Label htmlFor="paymentKey">결제 식별값 (선택)</Label>
-                  <Input
-                    id="paymentKey"
-                    value={paymentKeyInput}
-                    onChange={(e) => setPaymentKeyInput(e.target.value)}
-                    placeholder="Toss payment key 또는 기타 메모"
-                  />
-                </div>
-              </div>
-
-              {payment.status === 'paid' && (
-                <div className="mt-4 space-y-2">
-                  <Label htmlFor="reopenReason">재오픈 사유 (선택)</Label>
-                  <Input
-                    id="reopenReason"
-                    value={reopenReason}
-                    onChange={(e) => setReopenReason(e.target.value)}
-                    placeholder="재오픈 시 참고용 메모"
-                  />
-                </div>
-              )}
             </section>
 
             <section className="bg-white border border-slate-200 rounded-lg p-6">
