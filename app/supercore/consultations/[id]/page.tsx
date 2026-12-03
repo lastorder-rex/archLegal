@@ -31,7 +31,7 @@ interface Consultation {
   updated_at: string;
 }
 
-type PaymentStageStatus = 'locked' | 'requested' | 'awaiting' | 'paid';
+type PaymentStageStatus = 'locked' | 'requested' | 'awaiting' | 'paid' | 'canceled';
 
 interface PaymentStage {
   stageTemplateId: string;
@@ -74,7 +74,8 @@ const stageStatusMeta: Record<PaymentStageStatus, { text: string; className: str
   locked: { text: '비활성', className: 'bg-slate-200 text-slate-700' },
   requested: { text: '결제 요청됨', className: 'bg-amber-100 text-amber-700 border border-amber-200' },
   awaiting: { text: '결제 요청됨', className: 'bg-amber-100 text-amber-700 border border-amber-200' },
-  paid: { text: '결제 완료', className: 'bg-emerald-100 text-emerald-700 border border-emerald-200' }
+  paid: { text: '결제 완료', className: 'bg-emerald-100 text-emerald-700 border border-emerald-200' },
+  canceled: { text: '결제 취소됨', className: 'bg-red-100 text-red-700 border border-red-200' }
 };
 
 export default function ConsultationDetailPage() {
@@ -541,7 +542,11 @@ export default function ConsultationDetailPage() {
                             onClick={() => handleCancelPaymentRequest(stage.stageTemplateId)}
                             disabled={cancellingStageId === stage.stageTemplateId}
                           >
-                            {cancellingStageId === stage.stageTemplateId ? '취소 중...' : '결제 요청 취소'}
+                            {cancellingStageId === stage.stageTemplateId
+                              ? '처리 중...'
+                              : stage.status === 'canceled'
+                                ? '초기화 (재요청 가능)'
+                                : '결제 요청 취소'}
                           </Button>
                         ) : null}
                       </div>
