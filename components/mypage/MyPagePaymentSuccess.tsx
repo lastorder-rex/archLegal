@@ -87,13 +87,29 @@ export function MyPagePaymentSuccess({ orderId, paymentKey, amount }: PaymentSuc
   return (
     <section className="space-y-6 rounded-2xl border border-border bg-card p-6 shadow-sm">
       <header className="space-y-1">
-        <span className="inline-flex items-center rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700">
-          결제 완료
-        </span>
-        <h2 className="text-xl font-semibold text-foreground">결제가 정상적으로 처리되었습니다.</h2>
-        <p className="text-sm text-muted-foreground">
-          결제 내역은 관리자 검토 후 안내됩니다. 결제 상세는 하단 버튼을 눌러 다시 확인할 수 있습니다.
-        </p>
+        {status === 'success' ? (
+          <>
+            <span className="inline-flex items-center rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-semibold text-emerald-700">
+              결제 완료
+            </span>
+            <h2 className="text-xl font-semibold text-foreground">결제가 정상적으로 처리되었습니다.</h2>
+            <p className="text-sm text-muted-foreground">
+              결제 내역은 관리자 검토 후 안내됩니다. 결제 상세는 하단 버튼을 눌러 다시 확인할 수 있습니다.
+            </p>
+          </>
+        ) : status === 'error' ? (
+          <>
+            <span className="inline-flex items-center rounded-full border border-destructive/30 bg-destructive/10 px-3 py-1 text-xs font-semibold text-destructive">
+              결제 실패
+            </span>
+            <h2 className="text-xl font-semibold text-foreground">결제가 완료되지 않았습니다.</h2>
+            <p className="text-sm text-muted-foreground">
+              아래 사유를 확인한 뒤 다시 시도하거나 담당자에게 문의해주세요.
+            </p>
+          </>
+        ) : (
+          <h2 className="text-xl font-semibold text-foreground">결제 승인 정보를 확인하고 있습니다...</h2>
+        )}
       </header>
 
       <ul className="space-y-2 text-sm text-foreground">

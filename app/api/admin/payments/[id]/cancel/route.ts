@@ -107,16 +107,30 @@ export async function POST(
       }
     );
 
+    let tossData;
     if (!tossResponse.ok) {
       const errorData = await tossResponse.json().catch(() => ({}));
       console.error('[admin/payments/cancel] Toss API error:', errorData);
-      return NextResponse.json(
-        { error: errorData.message || '결제 취소 요청이 실패했습니다.' },
-        { status: tossResponse.status }
-      );
-    }
 
-    const tossData = await tossResponse.json();
+      // 토스 상점관리자에서 직접 취소된 경우(웹훅 누락 대비): 토스 실제 상태가 전액취소면 DB만 동기화
+      const detailResponse =
+        errorData.code === 'ALREADY_CANCELED_PAYMENT'
+          ? await fetch(`https://api.tosspayments.com/v1/payments/${paymentStage.payment_key}`, {
+              headers: { Authorization: authHeader }
+            })
+          : null;
+      const detail = detailResponse?.ok ? await detailResponse.json() : null;
+
+      if (detail?.status !== 'CANCELED') {
+        return NextResponse.json(
+          { error: errorData.message || '결제 취소 요청이 실패했습니다.' },
+          { status: tossResponse.status }
+        );
+      }
+      tossData = detail;
+    } else {
+      tossData = await tossResponse.json();
+    }
 
     // Update payment stage status to canceled
     const { error: updateError } = await supabase
