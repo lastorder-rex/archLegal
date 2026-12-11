@@ -143,6 +143,7 @@ app/
 ├── upload/                    # 파일 업로드 페이지
 ├── layout.tsx                 # 루트 레이아웃 (전역 레이아웃, Organization/WebSite JSON-LD)
 ├── sitemap.ts                 # 코드 생성 사이트맵(/sitemap.xml — 정적+지역+가이드 자동)
+├── rss.xml/route.ts           # 가이드 RSS 피드(/rss.xml — 네이버 서치어드바이저 RSS 제출용)
 ├── globals.css                # 전역 스타일
 ├── page.tsx                   # 홈페이지 (/)
 └── not-found.tsx              # 404 페이지
@@ -410,7 +411,10 @@ scripts/
 ├── import_seoul_building_title.py  # 서울시 건물 등기부 데이터 임포트
 ├── import_seoul_csv.py        # 서울시 CSV 데이터 임포트
 ├── delete-drive-file.js       # Google Drive 파일 삭제 (관리용)
-└── test-upload-logs.js        # 업로드 로그 테스트
+├── test-upload-logs.js        # 업로드 로그 테스트
+├── collect-violations.mjs     # VWorld 위반건축물 수집 → violation_buildings (AGENTS.md 절차 참고)
+├── collect-kcomwel-disease.mjs # 근로복지공단 질병판정서 API(data.go.kr 15110836) → 뇌심혈관질환 판정서 JSON/CSV (data/kcomwel/)
+└── drive-share-file.mjs       # 로컬 파일을 공유드라이브 폴더에 업로드 + 지정 이메일에만 열람권한 부여(--share/--unshare/--no-download/--as-sheets)
 ```
 
 #### 실행 방법:
@@ -709,6 +713,8 @@ lib/validations/consultation.ts에 검증 스키마도 추가하고"
 **마지막 업데이트**: 2026-07-04
 **프로젝트 버전**: 0.1.1
 
+
 ## 비공개 자료실 (2026-09-16)
 
 `app/case-room`과 `components/private-case`에서 자료 열람을 제공한다. `lib/private-case/server.ts` 및 `app/api/private-case`에서 공용 비밀번호·서명 세션을 검증하고 전용 사례연구 DB만 읽는다. 로컬 의료자료를 빌드에 포함하지 않는다. 환경변수·로그인 횟수 제한과 배포 절차는 `docs/PRIVATE_CASE_PORTAL.md` 참조.
+
