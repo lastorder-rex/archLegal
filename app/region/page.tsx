@@ -12,9 +12,9 @@ import { RegionConsultationCta } from '@/components/region/RegionConsultationCta
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: '서울시 위반건축물 양성화 — 자치구별 현황 | 양성화.com',
+  title: '서울시 불법건축물·위반건축물 양성화 — 자치구별 현황 | 양성화.com',
   description:
-    '서울특별시 25개 자치구별 위반건축물 등재 현황과 양성화 절차·이행강제금을 한눈에. 우리 동네 위반건축물 건수를 확인하고 내 집 주소로 즉시 진단하세요.',
+    '서울특별시 25개 자치구별 위반건축물(불법건축물) 등재 현황과 양성화 절차·이행강제금을 한눈에. 우리 동네 위반건축물 건수를 확인하고 내 집 주소로 즉시 진단하세요.',
   alternates: { canonical: 'https://www.archlegal.co.kr/region' },
 };
 

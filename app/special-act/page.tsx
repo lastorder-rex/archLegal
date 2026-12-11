@@ -24,7 +24,7 @@ const notoSerifKr = Noto_Serif_KR({
   display: 'swap',
 });
 
-const TITLE = '특정건축물 정리에 관한 특별조치법 해설 — 대상·절차·과태료 총정리 | 양성화.com';
+const TITLE = '특정건축물 양성화 — 특정건축물 정리에 관한 특별조치법 해설(대상·절차·과태료) | 양성화.com';
 const DESCRIPTION =
   '2026년 12월 17일 시행되는 특정건축물 정리에 관한 특별조치법(양성화 특별법) 완전 해설. 대상 건축물 기준, 제외 구역, 신고 절차, 이행강제금 5회분 과태료, 주차장 특례까지 조문별로 정리했습니다.';
 const URL = 'https://www.archlegal.co.kr/special-act';
