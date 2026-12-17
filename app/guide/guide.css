@@ -8,13 +8,19 @@
   word-break: keep-all;
 }
 
+@media (min-width: 640px) {
+  .guide-prose {
+    font-size: 1.125rem;
+  }
+}
+
 .guide-prose > *:first-child {
   margin-top: 0;
 }
 
 /* 본문 첫 문단(핵심 요약) 강조 */
 .guide-prose > p:first-of-type {
-  font-size: 1.05rem;
+  font-size: 1.05em;
   line-height: 1.9;
   color: hsl(var(--foreground));
   border-left: 4px solid hsl(var(--primary));
@@ -35,7 +41,7 @@
 }
 
 .guide-prose h3 {
-  font-size: 1.12rem;
+  font-size: 1.25rem;
   font-weight: 700;
   margin-top: 1.75rem;
   margin-bottom: 0.6rem;
@@ -111,7 +117,7 @@
   width: 100%;
   border-collapse: collapse;
   margin: 1.4rem 0;
-  font-size: 0.95rem;
+  font-size: 0.95em;
 }
 
 .guide-prose thead tr {

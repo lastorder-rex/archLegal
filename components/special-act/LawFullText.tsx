@@ -27,13 +27,13 @@ export function LawFullText() {
       <div className="mt-6 space-y-6">
         {LAW_FULL_TEXT.map(article => (
           <article key={article.heading}>
-            <h3 className="sa-serif text-sm font-bold text-foreground">{article.heading}</h3>
-            <p className="mt-1.5 whitespace-pre-line text-sm leading-7 text-muted-foreground">
+            <h3 className="sa-serif text-base font-bold text-foreground">{article.heading}</h3>
+            <p className="mt-1.5 whitespace-pre-line text-base leading-7 text-muted-foreground">
               {article.body}
             </p>
           </article>
         ))}
-        <p className="border-t border-border pt-4 text-xs text-muted-foreground">
+        <p className="border-t border-border pt-4 text-sm text-muted-foreground">
           출처: 국가법령정보센터(law.go.kr) —{' '}
           <a
             href={LAW_GO_KR_URL}

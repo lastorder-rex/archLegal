@@ -276,7 +276,7 @@ export default async function RegionIndexPage() {
                   <li key={d.code}>
                     <Link
                       href={`/region/${encodeURIComponent(d.name)}`}
-                      className="flex items-center gap-2 rounded-xl border border-border bg-background px-3 py-2 transition hover:border-primary hover:shadow-sm"
+                      className="flex items-center gap-2 rounded-xl border border-border bg-background px-3 py-2 transition hover:border-primary hover:shadow-sm hover:ring-1 hover:ring-primary"
                     >
                       <DistrictMap name={d.name} className="h-8 w-11 shrink-0" />
                       <span className="min-w-0 flex-1">

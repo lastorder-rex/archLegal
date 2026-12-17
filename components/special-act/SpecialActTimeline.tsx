@@ -65,8 +65,8 @@ export function SpecialActTimeline() {
               <p className="sa-serif sa-nums mt-4 text-lg font-bold tabular-nums text-foreground">
                 {date}
               </p>
-              <p className="mt-0.5 text-sm font-semibold text-foreground">{title}</p>
-              <p className="mt-1.5 text-sm leading-6 text-muted-foreground">{desc}</p>
+              <p className="mt-0.5 text-base font-semibold text-foreground">{title}</p>
+              <p className="mt-1.5 text-base leading-6 text-muted-foreground">{desc}</p>
             </li>
           ))}
         </ol>
@@ -83,8 +83,8 @@ export function SpecialActTimeline() {
             <p className="sa-serif sa-nums text-base font-bold tabular-nums text-foreground">
               {date}
             </p>
-            <p className="text-sm font-semibold text-foreground">{title}</p>
-            <p className="mt-0.5 text-sm leading-6 text-muted-foreground">{desc}</p>
+            <p className="text-base font-semibold text-foreground">{title}</p>
+            <p className="mt-0.5 text-base leading-6 text-muted-foreground">{desc}</p>
           </li>
         ))}
       </ol>

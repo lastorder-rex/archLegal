@@ -150,7 +150,7 @@ export default function SpecialActPage() {
             >
               &ldquo;
             </span>
-            <p className="sa-serif relative text-[0.98rem] font-semibold leading-[1.9] text-foreground sm:text-[1.08rem]">
+            <p className="sa-serif relative text-[1.05rem] font-semibold leading-[1.9] text-foreground sm:text-[1.15rem]">
               「특정건축물 정리에 관한 특별조치법」(법률 제21820호)은 2026년 6월 16일 제정되어{' '}
               <b>2026년 12월 17일부터 시행</b> 중인 <b>18개월 한시법</b>입니다. 2023년 12월 31일 당시 사실상 완공된 주거용
               위반건축물이 대상이며, 유효기간 만료는 <b>2028년 6월 16일</b>입니다. 사용승인을 받으려면 건축법 제80조에
@@ -210,11 +210,11 @@ export default function SpecialActPage() {
                     ['다가구주택', '연면적 660㎡ 이하', '제3조 제1항 제2호 나목'],
                   ]}
                 />
-                <p className="mt-3 text-xs text-muted-foreground">
+                <p className="mt-3 text-sm text-muted-foreground">
                   면적을 계산할 때는 증축·대수선한 부분 중 사용승인을 받지 못한 부분도 포함해 산정합니다(제3조 제1항).
                 </p>
 
-                <h3 className="sa-serif mt-8 text-base font-bold text-foreground">근린생활시설을 주택으로 쓰는 경우</h3>
+                <h3 className="sa-serif mt-8 text-lg font-bold text-foreground">근린생활시설을 주택으로 쓰는 경우</h3>
                 <Prose className="mt-2">
                   위 다세대·단독주택 기준에 해당하는 건축물 중, 근린생활시설로 허가를 받고 사실상 주택으로 사용한
                   건축물도 대상에 포함됩니다(제3조 제1항 제3호). 단, <b className="font-semibold text-foreground">2023년 12월 31일
@@ -245,7 +245,7 @@ export default function SpecialActPage() {
                     ['상습재해구역·환경정비구역 (8호)', '대통령령으로 지정'],
                   ]}
                 />
-                <p className="mt-3 max-w-[68ch] text-sm leading-7 text-muted-foreground">
+                <p className="mt-3 max-w-[68ch] text-base leading-7 text-muted-foreground">
                   또한 과거 폐지된 「준공미필기존건축물정리에관한특별조치법」이나 이전 특별조치법으로 이미 사용승인을 받고,
                   그 이후 소유권 변동이 없는 건축물도 이 법의 대상이 아닙니다(제3조 제3항).
                 </p>
@@ -285,8 +285,8 @@ export default function SpecialActPage() {
                         {String(i + 1).padStart(2, '0')}
                       </span>
                       <div>
-                        <p className="text-sm font-semibold text-foreground">{t}</p>
-                        <p className="mt-1 text-sm leading-6 text-muted-foreground">{d}</p>
+                        <p className="text-base font-semibold text-foreground">{t}</p>
+                        <p className="mt-1 text-base leading-6 text-muted-foreground">{d}</p>
                       </div>
                     </li>
                   ))}
@@ -304,13 +304,13 @@ export default function SpecialActPage() {
                       <h2 className="sa-serif text-2xl font-bold leading-snug sa-on-ink sm:text-[1.75rem]">
                         비용의 핵심: 이행강제금 5회분 과태료 (제9조)
                       </h2>
-                      <p className="mt-4 text-sm leading-7 sa-on-ink-muted sm:text-base">
+                      <p className="mt-4 text-base leading-8 sa-on-ink-muted sm:text-lg">
                         사용승인을 받으려면 건축법 제80조에 따라 산정한{' '}
                         <b className="font-semibold sa-on-ink">이행강제금의 5회분에 해당하는 과태료</b>를 납부해야 합니다(제9조 제1항).
                         이행강제금이 한 번도 부과된 적이 없어도 5회분이 부과되고, 5회 미만으로 이미 낸 이력이 있으면{' '}
                         <b className="font-semibold sa-on-ink">이미 납부한 금액을 차감</b>한 차액이 부과됩니다(제9조 제2항).
                       </p>
-                      <p className="mt-4 text-sm leading-7 sa-on-ink-muted">
+                      <p className="mt-4 text-base leading-7 sa-on-ink-muted">
                         한편 「전세사기피해자 지원 및 주거안정에 관한 특별법」에 따라 전세사기피해자가 전세사기피해주택을 매수한
                         경우에는 이 과태료를 부과하지 않습니다(제9조 제1항 단서).
                       </p>
@@ -339,7 +339,7 @@ export default function SpecialActPage() {
                           </span>
                         </div>
                       </div>
-                      <figcaption className="mt-4 text-xs leading-6 text-muted-foreground">
+                      <figcaption className="mt-4 text-sm leading-6 text-muted-foreground">
                         이행강제금 1회분을 300만 원으로 가정하면, 5회분 과태료는 1,500만 원입니다. 만약 과거에 이미
                         2회분(600만 원)을 납부했다면, 차감 후 900만 원이 부과됩니다. 실제 1회분 금액은 건물의 위반
                         면적·시가표준액 등에 따라 달라지므로, 정확한 금액은 개별 산정이 필요합니다.
@@ -367,7 +367,7 @@ export default function SpecialActPage() {
                 <ChapterHeading n="07">일정 타임라인 (부칙)</ChapterHeading>
                 <SpecialActTimeline />
                 <div className="mt-6 rounded-xl sa-paper-panel border-l-4 border-[color:var(--sa-alert)] px-5 py-4">
-                  <p className="text-sm leading-6 text-foreground">
+                  <p className="text-base leading-6 text-foreground">
                     건축위원회 심의 등 절차 기간을 고려하면 실질적인 준비 시한은 만료일보다 더 짧습니다. 여유 있게 미리
                     준비를 시작하는 것이 안전합니다.
                   </p>
@@ -473,7 +473,7 @@ function ChapterHeading({ n, children }: { n: string; children: React.ReactNode 
 
 function Prose({ children, className = '' }: { children: React.ReactNode; className?: string }) {
   return (
-    <p className={`mt-4 max-w-[68ch] text-sm leading-7 text-muted-foreground sm:text-base ${className}`}>
+    <p className={`mt-4 max-w-[68ch] text-base leading-8 text-muted-foreground sm:text-lg ${className}`}>
       {children}
     </p>
   );
@@ -507,7 +507,7 @@ function SummaryCol({
       <p className="sa-serif mt-1.5 text-[1.4rem] font-bold leading-tight text-foreground">
         {children}
       </p>
-      <p className="mt-1.5 text-xs text-muted-foreground">{sub}</p>
+      <p className="mt-1.5 text-sm text-muted-foreground">{sub}</p>
     </div>
   );
 }
@@ -515,7 +515,7 @@ function SummaryCol({
 function SaTable({ head, rows }: { head: string[]; rows: string[][] }) {
   return (
     <div className="mt-5 overflow-x-auto rounded-xl border border-border">
-      <table className="w-full border-collapse text-sm">
+      <table className="w-full border-collapse text-base">
         <thead>
           <tr className="sa-paper-panel text-left">
             {head.map(h => (
@@ -552,8 +552,8 @@ function SaTable({ head, rows }: { head: string[]; rows: string[][] }) {
 function ReceiptRow({ label, value }: { label: string; value: string }) {
   return (
     <div className="flex items-baseline justify-between gap-4">
-      <span className="text-sm text-muted-foreground">{label}</span>
-      <span className="sa-nums text-sm font-semibold tabular-nums text-foreground">{value}</span>
+      <span className="text-base text-muted-foreground">{label}</span>
+      <span className="sa-nums text-base font-semibold tabular-nums text-foreground">{value}</span>
     </div>
   );
 }
@@ -561,7 +561,7 @@ function ReceiptRow({ label, value }: { label: string; value: string }) {
 function InlineCta({ text }: { text: string }) {
   return (
     <div className="mt-6 flex flex-col items-start gap-3 rounded-xl sa-paper-panel border-l-4 border-[color:var(--sa-accent)] p-5 sm:flex-row sm:items-center sm:justify-between">
-      <p className="text-sm leading-6 text-foreground">{text}</p>
+      <p className="text-base leading-6 text-foreground">{text}</p>
       <Link
         href="/?address=open"
         className="inline-flex min-h-11 shrink-0 items-center justify-center rounded-xl bg-primary px-5 text-sm font-bold text-primary-foreground transition hover:opacity-90"

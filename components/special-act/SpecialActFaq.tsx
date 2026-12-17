@@ -36,7 +36,7 @@ export function SpecialActFaq({ items }: { items: FaqItem[] }) {
             <div
               id={`sa-faq-panel-${index}`}
               hidden={!isOpen}
-              className="pb-5 pr-8 text-sm leading-7 text-muted-foreground"
+              className="pb-5 pr-8 text-base leading-7 text-muted-foreground"
             >
               {item.answer}
             </div>

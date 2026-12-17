@@ -74,7 +74,7 @@ export default function GuideIndexPage() {
             <h1 className="mt-4 text-3xl font-extrabold leading-tight tracking-tight text-foreground sm:text-4xl">
               위반건축물 양성화 가이드
             </h1>
-            <p className="mt-4 max-w-3xl text-base leading-7 text-muted-foreground">
+            <p className="mt-4 max-w-3xl text-base leading-8 text-muted-foreground sm:text-lg">
               위반건축물 양성화의 절차와 비용, 위반 유형, 매매·전세 리스크를 주제별로 정리했습니다.{' '}
               <Link href="/special-act" className="font-semibold text-primary underline underline-offset-4 hover:opacity-80">
                 특별조치법
@@ -94,10 +94,10 @@ export default function GuideIndexPage() {
                   <li key={a.slug}>
                     <Link
                       href={`/guide/${encodeURIComponent(a.slug)}`}
-                      className="flex h-full flex-col rounded-2xl border border-border bg-card p-5 transition hover:border-primary hover:shadow-sm"
+                      className="flex h-full flex-col rounded-2xl border border-border bg-card p-5 transition hover:border-primary hover:shadow-sm hover:ring-1 hover:ring-primary"
                     >
-                      <h3 className="text-base font-bold leading-snug text-foreground">{a.title}</h3>
-                      <p className="mt-2 line-clamp-3 flex-1 text-sm leading-6 text-muted-foreground">
+                      <h3 className="text-lg font-bold leading-snug text-foreground">{a.title}</h3>
+                      <p className="mt-2 line-clamp-3 flex-1 text-base leading-7 text-muted-foreground">
                         {a.description}
                       </p>
                     </Link>

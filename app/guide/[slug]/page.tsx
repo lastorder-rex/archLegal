@@ -92,7 +92,7 @@ export default function GuideArticlePage({ params }: { params: { slug: string } 
         {/* 히어로 헤더 */}
         <section className="border-b border-border bg-muted/30">
           <div className="mx-auto w-full max-w-5xl px-6 py-10 sm:py-14">
-            <nav aria-label="breadcrumb" className="text-xs text-muted-foreground">
+            <nav aria-label="breadcrumb" className="text-sm text-muted-foreground">
               <Link href="/guide" className="underline-offset-4 transition hover:text-primary hover:underline">
                 양성화 가이드
               </Link>
@@ -105,7 +105,7 @@ export default function GuideArticlePage({ params }: { params: { slug: string } 
             <h1 className="mt-4 text-2xl font-extrabold leading-tight tracking-tight text-foreground sm:text-3xl">
               {article.title}
             </h1>
-            <p className="mt-3 text-sm text-muted-foreground">게시일 {publishedLabel}</p>
+            <p className="mt-3 text-base text-muted-foreground">게시일 {publishedLabel}</p>
           </div>
         </section>
 
@@ -125,10 +125,10 @@ export default function GuideArticlePage({ params }: { params: { slug: string } 
                   <li key={r.slug}>
                     <Link
                       href={`/guide/${encodeURIComponent(r.slug)}`}
-                      className="flex h-full flex-col rounded-xl border border-border bg-card p-4 transition hover:border-primary"
+                      className="flex h-full flex-col rounded-xl border border-border bg-card p-4 transition hover:border-primary hover:ring-1 hover:ring-primary"
                     >
                       <span className="text-xs font-semibold text-primary">{r.category}</span>
-                      <span className="mt-1.5 text-sm font-bold leading-snug text-foreground">{r.title}</span>
+                      <span className="mt-1.5 text-base font-bold leading-snug text-foreground">{r.title}</span>
                     </Link>
                   </li>
                 ))}
@@ -139,7 +139,7 @@ export default function GuideArticlePage({ params }: { params: { slug: string } 
           {/* ② 전환 CTA */}
           <section className="mt-10 rounded-2xl border border-border bg-primary/5 p-6 text-center">
             <h2 className="text-xl font-extrabold text-foreground">내 집이 대상인지, 지금 확인하세요</h2>
-            <p className="mt-2 text-sm text-muted-foreground">
+            <p className="mt-2 text-base text-muted-foreground">
               주소만 넣으면 위반 등재 여부·양성화 가능성을 확인할 수 있습니다.
             </p>
             <div className="mt-5 flex flex-wrap justify-center gap-3">
@@ -172,7 +172,7 @@ export default function GuideArticlePage({ params }: { params: { slug: string } 
                 이행강제금 계산
               </Link>
             </div>
-            <p className="mt-4 text-sm">
+            <p className="mt-4 text-base">
               <Link href="/guide" className="font-semibold text-primary underline-offset-4 hover:underline">
                 양성화 가이드 전체 보기
                 <ArrowRight className="ml-1 inline h-3.5 w-3.5" aria-hidden />
@@ -181,7 +181,7 @@ export default function GuideArticlePage({ params }: { params: { slug: string } 
           </section>
 
           {/* ③ 신뢰 푸터 */}
-          <section className="mt-8 rounded-2xl border border-border bg-card p-5 text-sm text-muted-foreground">
+          <section className="mt-8 rounded-2xl border border-border bg-card p-5 text-base text-muted-foreground">
             <p className="font-medium text-foreground">
               인건(仁建) 위반건축물 양성화 전문팀 검토
             </p>

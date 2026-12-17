@@ -86,7 +86,7 @@ export function EligibilityChecklist() {
                   <path d="M3 8.5l3.2 3.2L13 4.5" />
                 </svg>
               </span>
-              <span className="text-sm leading-6 text-foreground transition group-hover:text-foreground">
+              <span className="text-base leading-6 text-foreground transition group-hover:text-foreground">
                 {item}
               </span>
             </button>
@@ -108,7 +108,7 @@ export function EligibilityChecklist() {
           style={{ borderLeft: `4px solid ${toneAccent}` }}
         >
           <p className="sa-serif text-lg font-bold text-foreground">{result.title}</p>
-          <p className="mt-2 text-sm leading-6 text-muted-foreground">{result.desc}</p>
+          <p className="mt-2 text-base leading-6 text-muted-foreground">{result.desc}</p>
           <div className="mt-4 flex flex-wrap gap-3">
             <Link
               href="/check"
@@ -124,7 +124,7 @@ export function EligibilityChecklist() {
               무료 상담 신청
             </Link>
           </div>
-          <p className="mt-3 text-xs text-muted-foreground">
+          <p className="mt-3 text-sm text-muted-foreground">
             이 결과는 참고용 안내이며, 실제 대상 여부는 서류 검토와 전문가 상담으로 확인해야 합니다.
           </p>
         </div>
