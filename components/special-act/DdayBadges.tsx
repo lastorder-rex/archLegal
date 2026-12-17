@@ -46,7 +46,7 @@ export function DdayBadges() {
             !mounted
               ? '·'
               : started
-                ? '접수중'
+                ? '시행 중'
                 : `D-${toEffective.toLocaleString()}`
           }
         />

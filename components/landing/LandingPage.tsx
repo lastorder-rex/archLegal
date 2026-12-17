@@ -739,9 +739,9 @@ export function LandingPage({
               위반건축물 양성화, 이제 ‘법’으로 길이 열렸습니다
             </h1>
             <p className="text-lg text-primary-foreground opacity-80 sm:text-xl">
-              「특정건축물 정리에 관한 특별조치법」이 2026년 6월 16일 제정·공포되어 12월 17일 시행됩니다.
+              「특정건축물 정리에 관한 특별조치법」이 2026년 12월 17일 시행되어 신고 접수가 시작되었습니다.
               <br className="hidden sm:block" />
-              시행일부터 18개월 한시 — 지금 준비를 시작해야 안전하게 합법화할 수 있습니다.
+              2028년 6월 16일까지 18개월 한시 — 지금 신청을 준비해야 안전하게 합법화할 수 있습니다.
             </p>
             <div className="flex flex-col gap-4 sm:flex-row">
               {/* 1차 CTA는 addressHero 여부와 무관하게 기존 랜딩의 무료상담 팝업으로 유지 */}

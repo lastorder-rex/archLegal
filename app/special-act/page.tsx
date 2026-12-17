@@ -26,7 +26,7 @@ const notoSerifKr = Noto_Serif_KR({
 
 const TITLE = '특정건축물 양성화 — 특정건축물 정리에 관한 특별조치법 해설(대상·절차·과태료) | 양성화.com';
 const DESCRIPTION =
-  '2026년 12월 17일 시행되는 특정건축물 정리에 관한 특별조치법(양성화 특별법) 완전 해설. 대상 건축물 기준, 제외 구역, 신고 절차, 이행강제금 5회분 과태료, 주차장 특례까지 조문별로 정리했습니다.';
+  '2026년 12월 17일부터 시행 중인 특정건축물 정리에 관한 특별조치법(양성화 특별법) 완전 해설. 대상 건축물 기준, 제외 구역, 신고 절차, 이행강제금 5회분 과태료, 주차장 특례까지 조문별로 정리했습니다.';
 const URL = 'https://www.archlegal.co.kr/special-act';
 const OG_IMAGE =
   'https://rylclvdntoelktrameow.supabase.co/storage/v1/object/public/docu/archlegal-og.png';
@@ -152,7 +152,7 @@ export default function SpecialActPage() {
             </span>
             <p className="sa-serif relative text-[0.98rem] font-semibold leading-[1.9] text-foreground sm:text-[1.08rem]">
               「특정건축물 정리에 관한 특별조치법」(법률 제21820호)은 2026년 6월 16일 제정되어{' '}
-              <b>2026년 12월 17일 시행</b>되는 <b>18개월 한시법</b>입니다. 2023년 12월 31일 당시 사실상 완공된 주거용
+              <b>2026년 12월 17일부터 시행</b> 중인 <b>18개월 한시법</b>입니다. 2023년 12월 31일 당시 사실상 완공된 주거용
               위반건축물이 대상이며, 유효기간 만료는 <b>2028년 6월 16일</b>입니다. 사용승인을 받으려면 건축법 제80조에
               따라 산정한 이행강제금의 <b>5회분에 해당하는 과태료</b>를 납부해야 합니다(기납부 이행강제금은 차감).
             </p>
